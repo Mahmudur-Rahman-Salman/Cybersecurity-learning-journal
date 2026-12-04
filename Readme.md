@@ -1,10 +1,10 @@
-Cybersecurity Learning Journal
+# Cybersecurity Learning Journal
 
-Welcome to my Cybersecurity Learning Journal.
+## Welcome to my Cybersecurity Learning Journal.
 
 I am currently pursuing an MSc in Cyber Security at Birmingham City University. This repository documents my cybersecurity learning journey, practical exercises, technical research and personal understanding of important security concepts.
 
-Learning Objectives
+### Learning Objectives
 
 Understand cybersecurity fundamentals.
 
