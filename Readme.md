@@ -7,67 +7,46 @@ I am currently pursuing an MSc in Cyber Security at Birmingham City University. 
 ### Learning Objectives
 
 Understand cybersecurity fundamentals.
-
 Develop networking and system administration knowledge.
-
 Learn threat detection and incident response.
-
 Practise vulnerability assessment and security testing.
-
 Improve practical skills through hands-on labs.
-
 Explore application security and secure software development.
 
-Learning Resources
+### Learning Resources
 
 Cisco Networking Academy – Junior Cybersecurity Analyst Career Path
-
-PortSwigger Web Security Academy
-
 OWASP
-
 Practical cybersecurity labs and exercises
+Tryhackme
+lets defend
 
-Repository Structure
-
-Directory
-
+### Repository Structure
+## Directory
 Description
 
-01-introduction-to-cybersecurity
+### 01-introduction-to-cybersecurity
 
 Security fundamentals
 
-02-networking-basics
-
+### 02-networking-basics
 Networking concepts and protocols
-
-03-networking-devices
-
+### 03-networking-devices
 Network devices and configurations
 
-04-endpoint-security
-
+### 04-endpoint-security
 Endpoint protection
 
-05-network-defense
-
+### 05-network-defense
 Network security and defence
 
-06-cyber-threat-management
-
+### 06-cyber-threat-management
 Threat management and incident response
 
-practical-labs
+### practical-labs
+### Hands-on exercises and technical demonstrations
 
-Hands-on exercises and technical demonstrations
 
-resources
-
-Useful learning resources
-
-My Approach
-
+### My Approach
 I aim to document concepts in my own words, practise technical exercises, understand real-world applications and continuously improve my cybersecurity skills.
-
 This repository is a continuous learning project.
